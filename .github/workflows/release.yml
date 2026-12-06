@@ -15,7 +15,7 @@ jobs:
         include:
           - os: windows-latest
             build_args: --win nsis portable
-            artifacts: release/**/*-setup.exe release/**/*-portable.exe
+            artifacts: release/**/*.exe
           - os: ubuntu-latest
             build_args: --linux AppImage deb
             artifacts: release/**/*.AppImage release/**/*.deb
